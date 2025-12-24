@@ -1,0 +1,127 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', Arial, sans-serif;
+    background: #f4f6f8;
+    color: #1a1a1a;
+    transition: 0.3s;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(to right, #0a2540, #1fb6ff);
+    padding: 45px 70px;
+    color: white;
+}
+
+.title h1 {
+    margin: 0;
+    font-size: 60px;
+    letter-spacing: 5px;
+    font-weight: 700;
+}
+
+.title h2 {
+    margin-top: 10px;
+    font-size: 22px;
+    font-weight: 400;
+    color: #e0f2ff;
+}
+
+/* Dark Mode Button */
+.dark-btn {
+    background: rgba(255,255,255,0.15);
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.dark-btn:hover {
+    background: rgba(255,255,255,0.25);
+}
+
+/* Sections */
+section {
+    background: white;
+    margin: 40px auto;
+    padding: 40px;
+    width: 68%;
+    border-radius: 16px;
+}
+
+section h2 {
+    margin-top: 0;
+    color: #0a2540;
+}
+
+/* Skills */
+.skills span {
+    display: inline-block;
+    background: #1fb6ff;
+    color: white;
+    padding: 12px 20px;
+    margin: 8px;
+    border-radius: 25px;
+    font-size: 14px;
+}
+
+/* CV */
+iframe {
+    width: 100%;
+    height: 540px;
+    border-radius: 14px;
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    background: #0a2540;
+    color: white;
+    padding: 14px 32px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.btn:hover {
+    background: #163f73;
+}
+
+/* Footer */
+footer {
+    background: #0a2540;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
+
+footer a {
+    color: #1fb6ff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* Dark Mode */
+.dark {
+    background: #121212;
+    color: #f1f1f1;
+}
+
+.dark section {
+    background: #1e1e1e;
+}
+
+.dark header,
+.dark footer {
+    background: #000;
+}
